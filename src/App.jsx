@@ -6,6 +6,7 @@ import Component from "./components/Component";
 import ShowToggle from "./components/showToggle";
 import ControlledForm from "./components/ControlledForm";
 import RenderingList from "./components/RenderingList";
+import FilteringProducts from "./components/FilteringProducts";
 
 
 const App = () => {
@@ -17,7 +18,8 @@ const App = () => {
       {/*<Todo1/>*/}
         {/*<ShowToggle />*/}
        {/* <ControlledForm/>*/}
-       <RenderingList/>
+      {/* <RenderingList/>*/}
+      <FilteringProducts/>
     </div>
   );
 };
