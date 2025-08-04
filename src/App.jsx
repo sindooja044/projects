@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import Counter from "./components/counter";
 
 import Todo1 from "./components/Todo1";
@@ -13,6 +13,7 @@ import ChangeTheme from "./components/ChangeTheme";
 
 
 const App = () => {
+  const [theme, setTheme]=useState(true)
   return (
     <div>
       {/* <Counter/>*/}
@@ -25,7 +26,7 @@ const App = () => {
        {/*<FilteringProducts/>*/}
       {/* <CategoryFilter/>*/}
        {/*<CategoryFilterBasedonSelection/>*/}
-       <ChangeTheme/>
+       <ChangeTheme theme={theme} setTheme={setTheme}/>
     </div>
   );
 };
