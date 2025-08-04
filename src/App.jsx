@@ -8,6 +8,8 @@ import ControlledForm from "./components/ControlledForm";
 import RenderingList from "./components/RenderingList";
 import FilteringProducts from "./components/FilteringProducts";
 import CategoryFilter from "./components/CategoryFilter";
+import CategoryFilterBasedonSelection from "./components/CategoryFilterBasedonSelection";
+import ChangeTheme from "./components/ChangeTheme";
 
 
 const App = () => {
@@ -21,7 +23,9 @@ const App = () => {
        {/* <ControlledForm/>*/}
       {/* <RenderingList/>*/}
        {/*<FilteringProducts/>*/}
-       <CategoryFilter/>
+      {/* <CategoryFilter/>*/}
+       {/*<CategoryFilterBasedonSelection/>*/}
+       <ChangeTheme/>
     </div>
   );
 };
