@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 const AccordionComponent = () => {
-    const [active,setActive]=useState();
+  const [active, setActive] = useState();
 
   const qns = [
     {
@@ -14,20 +14,21 @@ const AccordionComponent = () => {
     {
       qn: "What is HTML",
       Answer: "HTML is a Markup Language",
-    }
+    },
   ];
-  const onQn=(index)=>{
-setActive(prevIndex=>(prevIndex===index?null:index))
-
-  }
+  const onQn = (index) => {
+    setActive((prevIndex)=>console.log(prevIndex))
+    setActive((prevIndex) => (prevIndex === index ? null : index));
+  };
 
   return (
     <div>
-      {qns.map((item,index)=>(
+      {qns.map((item, index) => (
         <div key={index}>
-            <p onClick={()=>onQn(index)}>{item.qn}</p>
-            {active===index && <p>{item.Answer}</p>}
-        </div>))}
+          <p onClick={() => onQn(index)}>{item.qn}</p>
+          {active === index && <p>{item.Answer}</p>}
+        </div>
+      ))}
     </div>
   );
 };

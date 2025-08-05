@@ -11,6 +11,8 @@ import CategoryFilter from "./components/CategoryFilter";
 import CategoryFilterBasedonSelection from "./components/CategoryFilterBasedonSelection";
 import ChangeTheme from "./components/ChangeTheme";
 import AccordionComponent from "./components/AccordionComponent";
+import TabsChanging from "./components/TabsChanging";
+import FetchingAPI from "./components/FetchingAPI";
 
 const App = () => {
   const [theme, setTheme] = useState(true);
@@ -27,7 +29,9 @@ const App = () => {
       {/* <CategoryFilter/>*/}
       {/*<CategoryFilterBasedonSelection/>*/}
       {/*<ChangeTheme theme={theme} setTheme={setTheme}/>*/}
-      <AccordionComponent/>
+       {/*<AccordionComponent/>*/}
+       {/*<TabsChanging/>*/}
+       <FetchingAPI/>
     </div>
   );
 };
