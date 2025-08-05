@@ -10,23 +10,24 @@ import FilteringProducts from "./components/FilteringProducts";
 import CategoryFilter from "./components/CategoryFilter";
 import CategoryFilterBasedonSelection from "./components/CategoryFilterBasedonSelection";
 import ChangeTheme from "./components/ChangeTheme";
-
+import AccordionComponent from "./components/AccordionComponent";
 
 const App = () => {
-  const [theme, setTheme]=useState(true)
+  const [theme, setTheme] = useState(true);
   return (
     <div>
       {/* <Counter/>*/}
-     
+
       {/*<Component/>*/}
       {/*<Todo1/>*/}
-        {/*<ShowToggle />*/}
-       {/* <ControlledForm/>*/}
+      {/*<ShowToggle />*/}
+      {/* <ControlledForm/>*/}
       {/* <RenderingList/>*/}
-       {/*<FilteringProducts/>*/}
+      {/*<FilteringProducts/>*/}
       {/* <CategoryFilter/>*/}
-       {/*<CategoryFilterBasedonSelection/>*/}
-       <ChangeTheme theme={theme} setTheme={setTheme}/>
+      {/*<CategoryFilterBasedonSelection/>*/}
+      {/*<ChangeTheme theme={theme} setTheme={setTheme}/>*/}
+      <AccordionComponent/>
     </div>
   );
 };
