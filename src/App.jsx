@@ -13,6 +13,7 @@ import ChangeTheme from "./components/ChangeTheme";
 import AccordionComponent from "./components/AccordionComponent";
 import TabsChanging from "./components/TabsChanging";
 import FetchingAPI from "./components/FetchingAPI";
+import RoutingComponent from "./components/RoutingComponent";
 
 const App = () => {
   const [theme, setTheme] = useState(true);
@@ -31,7 +32,8 @@ const App = () => {
       {/*<ChangeTheme theme={theme} setTheme={setTheme}/>*/}
        {/*<AccordionComponent/>*/}
        {/*<TabsChanging/>*/}
-       <FetchingAPI/>
+       {/*<FetchingAPI/>*/}
+       <RoutingComponent/>
     </div>
   );
 };
