@@ -10,11 +10,11 @@ const RoutingComponent = () => {
           <Route path="/contact2" element={<h1>Contact</h1>}/>
           <Route path="/home3" element={<h1>Home</h1>}/>
         </Routes>
-        <nav>
-      <Link to="/hero2">Hero1</Link> <br/>
-      <Link to="/contact2">Contact2</Link> <br/>
-      <Link to="/home3">Home3</Link>  <br/>
-      </nav>
+       <div>
+            <Link to="/hero2">Hero1</Link> <br/>
+            <Link to="/contact2">Contact2</Link> <br/>
+            <Link to="/home3">Home3</Link>  <br/>
+            </div>
       </BrowserRouter>
       
     </div>

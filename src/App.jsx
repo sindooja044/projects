@@ -14,6 +14,8 @@ import AccordionComponent from "./components/AccordionComponent";
 import TabsChanging from "./components/TabsChanging";
 import FetchingAPI from "./components/FetchingAPI";
 import RoutingComponent from "./components/RoutingComponent";
+import Counter1 from "./components/Counter1";
+
 
 const App = () => {
   const [theme, setTheme] = useState(true);
@@ -33,7 +35,9 @@ const App = () => {
        {/*<AccordionComponent/>*/}
        {/*<TabsChanging/>*/}
        {/*<FetchingAPI/>*/}
-       <RoutingComponent/>
+      {/* <RoutingComponent/>*/}
+      <Counter1/>
+       
     </div>
   );
 };
